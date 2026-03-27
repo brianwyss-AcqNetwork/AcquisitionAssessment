@@ -990,4 +990,10 @@ ${d.chapterLines}`;
   }
 
   // ── Fallback: open default mail client pre-filled, then show confirm ─────
-  const mailto = `mailto:${RECIPIENT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(bo
+  const mailto = `mailto:${RECIPIENT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}\`;
+  window.open(mailto);
+  showConfirm();
+}
+</script>
+</body>
+</html>
